@@ -9,3 +9,5 @@ The solution and initial writeup were done entirely by Claude (Fable-5.1), with 
 Supplementary code is stored in the supplements folder.
 
 *Formal verification*. A complete Lean 4/mathlib formalization of the proof is contained in [`lean/`](lean/). See [`lean/README.md`](lean/README.md) for the correspondence with the paper and instructions for reproducing the verification.
+
+See my [essay](https://pseudoeffective.github.io/essays/mathematics_in_the_dark_forest.html) for further context.
